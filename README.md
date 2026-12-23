@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **This repository has moved.** Alliage is now developed in a single repository,
+> [alliage-framework/framework](https://github.com/alliage-framework/framework): the templates are in [`dists/`](https://github.com/alliage-framework/framework/tree/beta/dists).
+> This repository is archived and no longer maintained. Please open issues and pull requests there.
+
 # 🚀 Alliage Framework Distributions
 
 > **Kickstart your next project with production-ready templates**
